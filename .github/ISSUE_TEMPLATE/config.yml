@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Self-Host Relay (Open Source)
+    url: https://github.com/nasdroid-app/nas-relay-edge
+    about: Standalone nas-relay-edge source code, Docker/systemd templates, and relay issues.
+  - name: Community Discussions
+    url: https://github.com/nasdroid-app/nasdroid/discussions
+    about: Ask questions, share spare-phone NAS setups, and discuss client playbooks.
+  - name: Security Vulnerability Disclosure
+    url: https://nasdroid.com/security
+    about: Please report security issues privately to security@nasdroid.com instead of opening a public issue.
