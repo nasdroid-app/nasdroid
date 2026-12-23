@@ -17,8 +17,6 @@
   </picture>
 </p>
 
-> **Disambiguation:** Looking for [`boswelja/NASdroid`](https://github.com/boswelja/NASdroid) (the archived Android remote-control client for TrueNAS)? Different project — **NASDroid (`nasdroid.com`)** runs *on the Android phone itself* as a standalone Rust NAS server.
-
 ---
 
 ## Your Drawer Phone Is Already a Silent, Fanless Micro-Server (With a Built-In UPS)

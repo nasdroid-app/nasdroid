@@ -17,8 +17,6 @@
   </picture>
 </p>
 
-> **先避个同名坑：** 如果你在找已归档的 TrueNAS 安卓远程客户端 [`boswelja/NASdroid`](https://github.com/boswelja/NASdroid)，那是另一个项目。**NASDroid (`nasdroid.com`) 是把你的安卓手机直接变成 NAS 服务端本身**（内置原生 Rust 多协议存储引擎）。
-
 ---
 
 ## 你抽屉里的旧手机，本来就是一台自带 UPS 的静音无风扇微主机
