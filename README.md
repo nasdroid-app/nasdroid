@@ -4,7 +4,7 @@
   <p>
     <a href="https://nasdroid.com"><strong>Website</strong></a> ·
     <a href="https://nasdroid.com/releases"><strong>Download &amp; SHA-256 (v1.1.0)</strong></a> ·
-    <a href="https://nasdroid.com/security"><strong>5-Min Packet Audit</strong></a> ·
+    <a href="https://nasdroid.com/security"><strong>Security &amp; Privacy</strong></a> ·
     <a href="https://nasdroid.com/self-host"><strong>Self-Host Relay</strong></a> ·
     <a href="README.zh-CN.md"><strong>简体中文</strong></a>
   </p>
@@ -159,7 +159,7 @@ Android blocks unrooted apps from binding ports below `1024`, so NASDroid binds 
 <details>
 <summary><strong>How do I verify NASDroid is not secretly uploading my files or phoning home?</strong></summary>
 
-Don't trust words—capture the packets yourself. Follow our **[5-Minute Security & Packet Audit Guide](https://nasdroid.com/security)** with RethinkDNS, NetGuard, or PCAPdroid. NASDroid has zero telemetry, zero ads, and zero analytics SDKs; toggle off the optional stateless release-manifest check (`GET /v1/updates/latest`) in **Settings → About** and literally **0 packets** ever touch the WAN—even with your router's internet cable unplugged, all local protocols, OCR, and offline audio transcription keep running.
+Don't take any developer's word for it—block WAN access permanently in RethinkDNS, NetGuard, or your router firewall (or run on an offline LAN with no internet at all). All 9 local NAS protocols, media streaming, on-device OCR, and offline audio transcription keep working with zero login walls. Zero ads, zero analytics SDKs; full network & permission boundaries are documented at **[nasdroid.com/security](https://nasdroid.com/security)**.
 </details>
 
 <details>

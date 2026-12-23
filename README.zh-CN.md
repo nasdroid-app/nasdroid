@@ -4,7 +4,7 @@
   <p>
     <a href="https://nasdroid.com/zh/"><strong>中文官网</strong></a> ·
     <a href="https://nasdroid.com/zh/releases"><strong>版本与 SHA-256 校验 (v1.1.0)</strong></a> ·
-    <a href="https://nasdroid.com/zh/security"><strong>5 分钟抓包自检</strong></a> ·
+    <a href="https://nasdroid.com/zh/security"><strong>安全与隐私边界</strong></a> ·
     <a href="https://nasdroid.com/zh/self-host"><strong>自建中继指南</strong></a> ·
     <a href="README.md"><strong>English</strong></a>
   </p>
@@ -125,7 +125,7 @@ c9a0b57e6afca1291da0bcec10675a85f6922f389e04920c835f7c69e635dcf5  nasdroid-v1.1.
 
 **为什么零账号无广告还能长期维护？** 全部 9 大本地协议、端侧搜索/OCR/语音转写、WebRTC P2P 点对点直连以及自建 `nas-relay-edge` 中继支持全部永久免费。可选付费的 Pro / 流量包**只用来覆盖官方托管中继服务器的带宽成本**——而且我们把同一套独立中继程序用 Apache-2.0 开源了，你随时可以在自己的 VPS 上 3 分钟自建，或者走 Tailscale / IPv6，永远不被任何平台绑架。
 
-> **抓包自检小提示：** 默认仅有一项无状态版本清单检查（`GET /v1/updates/latest`），在 **设置 → 关于** 关闭后，用 RethinkDNS / NetGuard 抓包实测真正做到 **0 外网数据包**。详见 [5 分钟安全与抓包自检指南](https://nasdroid.com/zh/security)。
+> **离线与防火墙友好：** 纯局域网使用时，你可以直接在 RethinkDNS / NetGuard 或路由器里**永久禁止 NASDroid 访问外网**（或直接断外网运行），所有本地协议、离线 OCR 与语音转写照常工作。完整权限与网络边界见 [安全架构说明](https://nasdroid.com/zh/security)。
 
 ---
 

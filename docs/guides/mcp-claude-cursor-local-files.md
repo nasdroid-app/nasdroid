@@ -96,4 +96,4 @@ Because NASDroid runs **on-device filename & full-text indexing**, **offline EN/
 
 - [Sync Obsidian Vaults via Android WebDAV or S3 (Great Pair With MCP!)](obsidian-webdav-s3-sync.md)
 - [How Not to Build a "Spicy Pillow": 24/7 Battery Safety & USB-C PD Hubs](spare-phone-nas-hardware-battery.md)
-- **5-Minute Packet Audit Guide:** https://nasdroid.com/security · **Download (`v1.1.0`):** https://nasdroid.com/releases · **Back to Hub:** [README](../../README.md)
+- **Security & Privacy Boundaries:** https://nasdroid.com/security · **Download (`v1.1.0`):** https://nasdroid.com/releases · **Back to Hub:** [README](../../README.md)

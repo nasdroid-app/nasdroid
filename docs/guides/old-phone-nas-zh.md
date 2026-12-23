@@ -127,9 +127,9 @@
 
 ---
 
-## 八、5 分钟自证零外联 + 零绑定外网方案
+## 八、隐私边界与零绑定外网方案
 
-别信任何口头隐私承诺：在 **设置 → 关于** 关闭可选的无状态版本清单检查（`GET /v1/updates/latest`），直接拔掉路由器外网线或打开 **RethinkDNS / NetGuard** 盯 5 分钟，实测 **0 外网数据包**（详见 [5 分钟安全与抓包自检指南](https://nasdroid.com/zh/security)）。
+纯局域网场景下，最稳妥的方式就是直接在 **RethinkDNS / NetGuard** 或家里路由器里把 NASDroid 的外网权限**永久封禁**（或者在无外网环境下运行），文件共享、影音播放、本地 OCR 和离线语音转写全部照常工作，不弹任何登录框（完整权限与数据边界见 [安全架构说明](https://nasdroid.com/zh/security)）。
 
 需要出门连回家里时，可用浏览器 **WebRTC P2P 直连**、家里公网 IPv6 / WireGuard / Tailscale，或用 Apache-2.0 开源的 [`nas-relay-edge`](https://github.com/nasdroid-app/nas-relay-edge) 在自己 VPS 上 3 分钟自建不限速私有中继。
 

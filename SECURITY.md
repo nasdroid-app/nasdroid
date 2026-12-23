@@ -1,8 +1,8 @@
 # Security Policy
 
-## Threat Model & 5-Minute Self-Audit
+## Threat Model & Security Architecture
 
-Read our full security architecture, server data visibility disclosure, minimal Android permissions breakdown, and packet-capture self-audit guide at:
+Read our full security architecture, server data visibility disclosure, minimal Android permissions breakdown, and network isolation guide at:
 
 - **https://nasdroid.com/security**
 
