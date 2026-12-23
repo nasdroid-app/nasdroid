@@ -2,7 +2,7 @@
 
 Post any "old phone as a home server" build on Reddit or HN and the #1 comment in under 30 seconds is guaranteed to be: **`r/spicypillows` — won't leaving it plugged in 24/7 puff the battery?**
 
-Fair question. An old `arm64-v8a` Android phone (Android 8.0+) is an absurdly efficient 1–2W fanless micro-server with a built-in UPS — *if* you handle power, USB storage, and Android's background killer properly. Here is what actually works long-term.
+Fair question. An old `arm64-v8a` Android phone (Android 8.0+) makes a surprisingly capable, silent, low-power micro-server with a built-in UPS — *if* you handle power, USB storage, and Android's background killer properly. Here is what actually works long-term.
 
 ---
 
@@ -49,7 +49,7 @@ Full brand-by-brand table: **[Android 24/7 Keep-Alive & Battery Compatibility Ma
 
 ## 4. Storage Safety Reality Check
 
-A single phone (or single external USB SSD) is a **1.5W personal server**, not a RAID-Z2 array. Keep a second copy of irreplaceable family photos or tax records (3-2-1 rule) — you can automate encrypted snapshots out of your phone using [Restic / rclone](backups-restic-rclone-s3-sftp.md).
+A single phone (or single external USB SSD) is a **convenient personal micro-server**, not a RAID-Z2 array. Keep a second copy of irreplaceable family photos or tax records (3-2-1 rule) — you can automate encrypted snapshots out of your phone using [Restic / rclone](backups-restic-rclone-s3-sftp.md).
 
 ---
 

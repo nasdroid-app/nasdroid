@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>NASDroid — Turn Any Old Android Phone into a 1.5W Private NAS Server</h1>
+  <h1>NASDroid — Turn Any Android Phone into a Private NAS Server</h1>
   <p><strong>No root · No Termux · Zero accounts · 9 native Rust protocols · Local AI MCP Server · WebRTC P2P</strong></p>
   <p>
     <a href="https://nasdroid.com"><strong>Website</strong></a> ·
@@ -21,16 +21,16 @@
 
 ---
 
-## Your Drawer Phone Is Already a 1.5W Fanless Micro-Server (With a Built-In UPS)
+## Your Drawer Phone Is Already a Silent, Fanless Micro-Server (With a Built-In UPS)
 
-That old Pixel, Galaxy, Xiaomi, or Xperia collecting dust in your drawer has fast UFS flash storage, Wi-Fi 6, USB-C 3.0, **0 dBA noise**, **~1.5W idle draw (~$1.50/year in electricity)**, and a lithium battery that keeps it alive through power outages.
+That old Pixel, Galaxy, Xiaomi, or Xperia collecting dust in your drawer has fast UFS flash storage, Wi-Fi 6, USB-C, **0 dBA fanless silence**, minimal idle power draw, and a built-in battery that rides out short power outages.
 
 Normally, turning an unrooted phone into a real home server means fighting Termux phantom-process killers, wrestling with wake-locks, and gluing five brittle apps together. **NASDroid compiles a full multi-protocol Rust storage engine into one normal Android APK** (`Android 8.0+ arm64-v8a`) — pick a folder (or plug in a USB-C SSD via a PD hub), tap **Start**, and mount it everywhere in 60 seconds.
 
 | | Spare Phone + **NASDroid** | Entry 2-Bay NAS + Drives | Spare Phone + Termux DIY |
 |---|---|---|---|
 | **Upfront hardware cost** | **$0** (already in your drawer) | $350 – $550 | $0 |
-| **Idle power & noise** | **1–2 W · 0 dBA (fanless)** | 15–28 W · 25–32 dBA hum | 1–3 W · 0 dBA |
+| **Idle power & noise** | **Low idle (~1–2 W screen-off, phone only) · 0 dBA** | 15–28 W · 25–32 dBA hum | Low idle · 0 dBA |
 | **Power-outage UPS** | **Built-in battery (6–12 hrs)** | Costs +$100 external UPS | Built-in battery |
 | **Setup time** | **60 seconds (1 APK, no root)** | 45+ minutes | Half a weekend + wake-lock pain |
 | **Built-in protocols** | **9** (SMB, WebDAV, S3, SFTP, FTPS, DLNA, OpenSubsonic, OPDS, **AI MCP**) + PWA | SMB, WebDAV, SFTP, DLNA (no native MCP) | Whatever daemons survive Android OOM |
@@ -40,7 +40,7 @@ Normally, turning an unrooted phone into a real home server means fighting Termu
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐
-│  Android Phone (Android 8.0+ arm64-v8a · NO ROOT · ~1.5W · 0 accounts) │
+│  Android Phone (Android 8.0+ arm64-v8a · NO ROOT · Silent · 0 accounts) │
 │                                                                         │
 │  [Internal Flash / SD Card / USB-C PD External SSD]                     │
 │         │                                                               │
@@ -79,7 +79,7 @@ Normally, turning an unrooted phone into a real home server means fighting Termu
 ## When to Use (and When NOT to Use) NASDroid
 
 - **Do NOT use NASDroid** if you need 40 TB of ZFS/RAID-Z2 parity, 10GbE video-editing scratch disks, or a 20-container Docker `*arr` / Jellyfin GPU-transcoding homelab — buy a dedicated mini-PC or multi-bay NAS for that.
-- **DO use NASDroid** when you want an always-on, silent, 1.5W personal server for **private Obsidian sync**, **Claude/Cursor local MCP document search**, **Infuse/Smart TV movie streaming**, **CarPlay lossless FLAC (OpenSubsonic)**, **Kindle/Boox wireless e-books (OPDS)**, **encrypted laptop Restic backups**, or a **pocket travel / camera-dump NAS** using hardware you already own.
+- **DO use NASDroid** when you want an always-on, silent, low-power personal server for **private Obsidian sync**, **Claude/Cursor local MCP document search**, **Infuse/Smart TV movie streaming**, **CarPlay lossless FLAC (OpenSubsonic)**, **Kindle/Boox wireless e-books (OPDS)**, **encrypted laptop Restic backups**, or a **pocket travel / camera-dump NAS** using hardware you already own.
 
 ---
 
